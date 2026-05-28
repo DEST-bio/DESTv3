@@ -12,7 +12,7 @@
 
 
 ### run as: sbatch /home/aob2x/DESTv3/examples/mapping/mapping_v2.sh
-### sacct -j 13548062
+### sacct -j 13548169
 ### cat /scratch/aob2x/logs/RunDest.13548062*.err
 # ijob -A berglandlab -c20 -p standard --mem=64G
 
