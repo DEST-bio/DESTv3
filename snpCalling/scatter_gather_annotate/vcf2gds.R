@@ -6,7 +6,8 @@ library(SeqArray)
 
 args = commandArgs(trailingOnly=TRUE)
 vcf.fn=args[[1]]
-gds.fn=gsub(".vcf", ".gds", vcf.fn)
+gds.fn=sub("\\.vcf(\\.gz)?$", ".gds", vcf.fn)  # only the extension: x.vcf.gz -> x.gds (old gsub also hit "/vcf/" dirs)
+stopifnot(gds.fn != vcf.fn)
 
 #vcf.fn=paste(vcf.fn, ".gz", sep="")
 #vcf.fn="/scratch/aob2x/14Nov2025_sim_dest3/dest.sim.all.SNAPE.001.50.14Nov2025_sim.norep.ann.vcf"

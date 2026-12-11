@@ -20,7 +20,6 @@
 module load apptainer/1.4.5
 #apptainer build -F /scratch/aob2x/dest_v3.sif docker://alanbergland/dest_v3:latest
 
-### prep reference genome
 
 singularity run \
 /project/berglandlab/multispecies_endemism/dest_v3.sif  \

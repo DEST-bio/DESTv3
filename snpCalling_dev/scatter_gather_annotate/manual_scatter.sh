@@ -21,20 +21,21 @@ trap 'rm -rf ${tmpdir}' EXIT
 
 #module load htslib bcftools parallel intel/18.0 intelmpi/18.0 mvapich2/2.3.1 R/3.6.3 python/3.6.6 vcftools/0.1.16
 #module load htslib/1.10.2 bcftools/1.9 parallel/20200322 intel/18.0 intelmpi/18.0 R/3.6.3 python/3.6.6 vcftools/0.1.16
-module load htslib/1.17  bcftools/1.17 parallel/20250722 gcc/11.4.0 openmpi/4.1.4 python/3.11.4 vcftools/0.1.16 R/4.3.1
+#module load htslib/1.17  bcftools/1.17 parallel/20250722 gcc/11.4.0 openmpi/4.1.4 python/3.11.4 vcftools/0.1.16 R/4.3.1
+#module load bedtools/2.30.0
+module load htslib/1.17  bcftools/1.17 parallel/20250722 gcc/14.2.0  openmpi/5.0.7 python/3.11.4 vcftools/0.1.16 R/4.6.0
 module load bedtools/2.30.0
-
 
 ## Run params
   popSet=all
-  method=SNAPE
-  species=sim
+  method=PoolSNP
+  species=microbes
   maf=001
   mac=50
-  version=20Nov2025_sim
-  wd=/scratch/aob2x/${version}_sim_dest3
+  version=05Oct2026_microbes
+  wd=/scratch/aob2x/${version}_ExpEvo_microbes
   script_dir=~/DESTv3/snpCalling_dev
-  pipeline_output=/scratch/aob2x/dest_v3_output
+  pipeline_output=/project/berglandlab/DEST/mapping_output
   reference_genome=/project/berglandlab/Dmel_genomic_resources/References/DESTv3_dmelholo/holo.dmel_6.54.dsim_3.1.dest3.fa
   focalFile=/home/aob2x/DESTv3/examples/mapping/focalFile
   nJobs=2000

@@ -92,7 +92,7 @@ cd parts
 # Gluconobacter morbifer
   curl -O ftp://ftp.ensemblgenomes.org/pub/release-32/bacteria/fasta/bacteria_24_collection/gluconobacter_morbifer_g707/dna/Gluconobacter_morbifer_g707.ASM23435v1.dna.nonchromosomal.fa.gz
   gunzip -c Gluconobacter_morbifer_g707.ASM23435v1.dna.nonchromosomal.fa.gz | sed 's/>* .*/_C_morbifer/g'  > C_morbifer.fasta
-
+-
 # Providencia burhodogranariea
   curl -O ftp://ftp.ensemblgenomes.org/pub/release-32/bacteria/fasta/bacteria_3_collection/providencia_burhodogranariea_dsm_19968/dna/Providencia_burhodogranariea_dsm_19968.ASM31485v2.dna.toplevel.fa.gz
   gunzip -c Providencia_burhodogranariea_dsm_19968.ASM31485v2.dna.toplevel.fa.gz | sed 's/>* .*/_P_burhodogranariea/g'  > P_burhodogranariea.fasta
